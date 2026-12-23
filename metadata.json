@@ -1,0 +1,6 @@
+{
+  "name": "Zaiqa Darbar — Online Ordering",
+  "description": "Premium mobile-first Pakistani restaurant online ordering and management demo for Zaiqa Darbar, Gulberg III, Lahore.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
